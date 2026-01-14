@@ -1,0 +1,5 @@
+@if (url(); as urlStr) {
+<img class="profile-avatar" [src]="urlStr | imgUrl" [alt]="alt()" />
+} @else {
+<img class="profile-avatar" src="/assets/avatar.jpg" alt="avatar profile" />
+}

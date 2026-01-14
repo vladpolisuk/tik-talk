@@ -1,0 +1,27 @@
+<app-avatar-circle
+	class="size32"
+	[alt]="profile()?.username"
+	[url]="profile()?.avatarUrl"
+></app-avatar-circle>
+
+<div class="post-form">
+	@if (!isCommentInput) {
+	<input
+		type="text"
+		[(ngModel)]="postTitle"
+		class="form-input"
+		placeholder="My super post"
+	/>
+	}
+
+	<textarea
+		[(ngModel)]="postText"
+		placeholder="Type something ..."
+		(input)="onTextareaInput($event)"
+		class="hidden-textarea"
+	></textarea>
+</div>
+
+<button (click)="onCreatePost()" class="btn btn-icon">
+	<img class="send-btn-icon" src="/assets/send.svg" alt="" />
+</button>

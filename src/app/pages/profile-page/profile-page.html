@@ -1,0 +1,50 @@
+@if (profile | async; as profileData) {
+<app-profile-header [profile]="profileData"></app-profile-header>
+
+<main class="profile-body">
+	<app-post-feed></app-post-feed>
+
+	<div class="profile-sidebar">
+		<h3>Подписчики</h3>
+
+		<div class="profile-sidebar__subscribers">
+			@for (profile of subscribers | async; track profile.id) {
+			<a
+				class="subscriber-avatar-btn"
+				[routerLink]="[`/profile/${profile.id}`]"
+			>
+				<app-avatar-circle
+					[alt]="profile.username"
+					[url]="profile.avatarUrl"
+					class="size32"
+				></app-avatar-circle>
+			</a>
+			}
+
+			<a class="to-search" [routerLink]="[`/search`]"> </a>
+		</div>
+
+		<h3>Навыки</h3>
+
+		<div class="profile-sidebar__skills">
+			<div class="profile-card__tags">
+				@for (skill of profileData.stack; track skill) {
+				<span class="skill-tag">{{ skill }}</span>
+				}
+			</div>
+		</div>
+
+		<h3>О себе</h3>
+
+		<div class="profile-sidebar__about">
+			<p>
+				{{
+					profileData.description
+						? profileData.description
+						: "Расскажите о себе"
+				}}
+			</p>
+		</div>
+	</div>
+</main>
+}

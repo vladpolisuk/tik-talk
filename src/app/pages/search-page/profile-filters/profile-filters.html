@@ -1,0 +1,36 @@
+<form [formGroup]="searchForm" class="profile-filters-form">
+	<div class="profile-filters-form__wrapper">
+		<label class="form-label">
+			Имя
+
+			<input
+				formControlName="firstName"
+				type="text"
+				class="form-input"
+				placeholder="Иван"
+			/>
+		</label>
+
+		<label class="form-label">
+			Фамилия
+
+			<input
+				formControlName="lastName"
+				type="text"
+				class="form-input"
+				placeholder="Иванов"
+			/>
+		</label>
+
+		<label class="form-label">
+			Стэк
+
+			<input
+				formControlName="stack"
+				type="text"
+				class="form-input"
+				placeholder="Навыки, технологии"
+			/>
+		</label>
+	</div>
+</form>

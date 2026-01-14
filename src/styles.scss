@@ -1,1 +1,83 @@
 /* You can add global styles to this file, and also import other style files */
+@import url("https://fonts.googleapis.com/css2?family=Onest:wght@400;700&display=swap");
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+:root {
+	--dark-color: #000000;
+	--background-color: #161616;
+	--primary-color: #ae7aff;
+	--light-color: #ffffff;
+}
+
+body {
+	margin: 0;
+	padding: 0;
+	font-family: Onest, sans-serif;
+	background-color: var(--background-color);
+	color: var(--light-color);
+}
+
+.btn {
+	border: none;
+	background: var(--primary-color);
+	color: var(--light-color);
+	padding: 10px 20px;
+	font-weight: 700;
+	font-size: 14px;
+	line-height: 24px;
+	cursor: pointer;
+	width: 100%;
+}
+
+.btn-icon {
+	border: none;
+	background: var(--primary-color);
+	height: fit-content;
+	color: var(--light-color);
+	padding: 10px 10px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	cursor: pointer;
+	width: fit-content;
+}
+
+.form-label {
+	font-weight: 500;
+	font-size: 14px;
+	line-height: 16px;
+	color: var(--light-color);
+	display: flex;
+	flex-direction: column;
+	margin-bottom: 20px;
+	gap: 12px;
+}
+
+.form-input {
+	width: 100%;
+	display: block;
+	border-radius: 4px;
+	border: 1px solid var(--light-color);
+	padding: 12px 20px;
+	background: var(--dark-color);
+	font-size: 16px;
+	color: var(--light-color);
+	font-weight: 400;
+}
+
+.form-textarea {
+	width: 100%;
+	display: block;
+	border-radius: 4px;
+	border: 1px solid var(--light-color);
+	padding: 12px 20px;
+	background: var(--dark-color);
+	font-size: 16px;
+	color: var(--light-color);
+	font-weight: 400;
+}

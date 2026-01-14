@@ -1,0 +1,9 @@
+:host {
+	display: grid;
+	grid-template-columns: 300px 1fr;
+	height: 100dvh;
+	background-image: url("/assets/bg.png");
+	background-repeat: no-repeat;
+	background-position: center;
+	background-size: cover;
+}

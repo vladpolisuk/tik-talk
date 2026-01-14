@@ -1,0 +1,44 @@
+.profile-header {
+	display: grid;
+	grid-template-columns: 112px 1fr 200px;
+	align-items: center;
+	grid-gap: 24px;
+	padding: 20px;
+}
+
+.profile-header-avatar {
+	width: 112px;
+	height: 112px;
+	border-radius: 50%;
+	object-fit: cover;
+}
+
+.profile-header-content {
+	display: flex;
+	align-items: flex-start;
+	gap: 0px;
+	flex-direction: column;
+}
+
+.profile-header-fullname {
+	font-size: 24px;
+	line-height: 24px;
+	font-weight: 700;
+	margin: 0;
+}
+
+.profile-header-username {
+	opacity: 50%;
+	font-size: 16px;
+	line-height: 18px;
+}
+
+.profile-header-btn {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	gap: 8px;
+	width: fit-content;
+	color: var(--dark-color);
+	text-decoration: none;
+}

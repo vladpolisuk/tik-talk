@@ -1,0 +1,55 @@
+<img src="/assets/logo.svg" class="sidebar-logo" alt="logo" />
+
+<nav>
+	<ul class="main-menu-list">
+		<li *ngFor="let item of menuItems" class="menu-item-container">
+			<a
+				routerLinkActive="menu-item-active"
+				[routerLink]="item.link"
+				class="menu-item"
+			>
+				<img
+					[src]="item.icon.src"
+					[alt]="item.icon.alt"
+					class="menu-icon"
+				/>
+
+				<p class="menu-item-text">
+					{{ item.label }}
+				</p>
+			</a>
+		</li>
+	</ul>
+</nav>
+
+<p class="subscribes-title">Подписчики</p>
+
+@for (profile of subscribers | async; track profile.id) {
+<app-subscribers-card [profile]="profile"></app-subscribers-card>
+}
+
+<div class="to-all-subscribers">
+	<a [routerLink]="['/subscribers']" class="to-all-subscribers-link">
+		<p>Все подписчики</p>
+
+		<img
+			class="to-all-subscribers-icon"
+			src="/assets/arrow-right.svg"
+			alt="arrow right"
+		/>
+	</a>
+</div>
+
+<a [routerLink]="['/settings']" class="sidebar-footer">
+	@if (me(); as me) {
+	<app-avatar-circle
+		[alt]="me.username"
+		[url]="me.avatarUrl"
+		class="size42"
+	></app-avatar-circle>
+
+	<strong class="sidebar-footer-name">
+		{{ me.username }}
+	</strong>
+	}
+</a>

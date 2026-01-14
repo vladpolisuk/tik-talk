@@ -1,0 +1,15 @@
+:host {
+	padding: 20px;
+}
+
+.profile-filters-form {
+	padding: 20px;
+	border: 1px solid var(--light-color);
+	background-color: var(--dark-color);
+}
+
+.profile-filters-form__wrapper {
+	display: grid;
+	grid-template-columns: 1fr 1fr 1fr;
+	grid-gap: 20px;
+}

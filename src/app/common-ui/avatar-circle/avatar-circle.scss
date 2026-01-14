@@ -1,0 +1,29 @@
+:host.size32 .profile-avatar {
+	width: 32px;
+	height: 32px;
+}
+
+:host.size42 .profile-avatar {
+	width: 42px;
+	height: 42px;
+}
+
+:host.size112 .profile-avatar {
+	width: 112px;
+	height: 112px;
+}
+
+:host.size123 .profile-avatar {
+	width: 123px;
+	height: 123px;
+}
+
+:host.size70 .profile-avatar {
+	width: 70px;
+	height: 70px;
+}
+
+.profile-avatar {
+	border-radius: 50%;
+	object-fit: cover;
+}

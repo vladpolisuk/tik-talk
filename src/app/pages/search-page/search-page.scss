@@ -1,0 +1,11 @@
+:host {
+	display: grid;
+}
+
+.profile-cards__wrapper {
+	padding: 20px;
+	display: flex;
+	flex-direction: column;
+	justify-content: stretch;
+	gap: 8px;
+}

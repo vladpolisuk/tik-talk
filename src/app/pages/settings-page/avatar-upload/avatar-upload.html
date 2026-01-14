@@ -1,0 +1,20 @@
+<img [src]="preview()" class="avatar-upload-image" alt="" />
+
+<div
+	appDnd
+	class="dropzone"
+	tabindex="0"
+	(fileDropped)="onFileDropped($event)"
+	(keyup.enter)="fileDrop.click()"
+>
+	<img src="/assets/upload.svg" alt="" />
+	<p>Перетащите изображение или загрузите его</p>
+
+	<input
+		tabindex="-1"
+		class="avatar-input"
+		type="file"
+		#fileDrop
+		(change)="fileBrowserHandler($event)"
+	/>
+</div>

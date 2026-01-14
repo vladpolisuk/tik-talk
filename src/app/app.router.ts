@@ -1,0 +1,38 @@
+import { Routes } from '@angular/router';
+import { canActivateAuth } from './auth/auth.guard';
+import { Layout } from './common-ui/layout/layout';
+import { LoginPage } from './pages/login-page/login-page';
+import { ProfilePage } from './pages/profile-page/profile-page';
+import { SearchPage } from './pages/search-page/search-page';
+import { SettingsPage } from './pages/settings-page/settings-page';
+
+export const routes: Routes = [
+	{
+		path: '',
+		component: Layout,
+		children: [
+			{
+				path: '',
+				redirectTo: 'profile/me',
+				pathMatch: 'full',
+			},
+			{
+				path: 'search',
+				component: SearchPage,
+			},
+			{
+				path: 'profile/:id',
+				component: ProfilePage,
+			},
+			{
+				path: 'settings',
+				component: SettingsPage,
+			},
+		],
+		canActivate: [canActivateAuth],
+	},
+	{
+		path: 'login',
+		component: LoginPage,
+	},
+];

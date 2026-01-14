@@ -1,0 +1,57 @@
+<form class="login-form" [formGroup]="form" (ngSubmit)="onSubmit()">
+	<h1 class="login-form__title">Вход</h1>
+
+	<div class="login-form__fields">
+		<label class="form-label">
+			Telegram ID
+
+			<div class="input-with-icon">
+				<input
+					formControlName="username"
+					type="text"
+					class="form-input"
+					placeholder="Введите логин"
+				/>
+
+				<img
+					src="/assets/telegram.svg"
+					alt="telegram"
+					class="input-right-icon"
+				/>
+			</div>
+		</label>
+
+		<label class="form-label">
+			Пароль
+
+			<div class="input-with-icon">
+				<input
+					formControlName="password"
+					[type]="isPasswordVisible() ? 'text' : 'password'"
+					class="form-input"
+					placeholder="Введите пароль"
+				/>
+
+				<button
+					type="button"
+					class="input-right-button"
+					(click)="isPasswordVisible.set(!isPasswordVisible())"
+				>
+					<img
+						[src]="
+							isPasswordVisible()
+								? '/assets/eye-opened.svg'
+								: '/assets/eye-closed.svg'
+						"
+						alt="show / hide"
+						class="input-icon"
+					/>
+				</button>
+			</div>
+		</label>
+	</div>
+
+	<button type="submit" class="btn">Войти</button>
+</form>
+
+<img src="/assets/login-logo.svg" alt="login logo" class="login-logo" />

@@ -1,0 +1,46 @@
+<app-avatar-circle
+	class="size32"
+	[url]="post()?.author?.avatarUrl"
+	[alt]="post()?.author?.username"
+></app-avatar-circle>
+
+<div class="post-wrapper">
+	<div class="post-body">
+		<div class="post-header">
+			<p class="post-author">
+				{{ post()?.author?.firstName }} {{ post()?.author?.lastName }}
+			</p>
+
+			<p class="post-createdat">
+				{{ post()?.createdAt | date : "HH:mm, dd MMM y" }}
+			</p>
+		</div>
+
+		<div class="post-title">
+			{{ post()?.title }}
+		</div>
+
+		<div class="post-content">
+			{{ post()?.content }}
+		</div>
+
+		<div class="post-counters">
+			<div class="post-comments-amount">
+				<img src="/assets/comment.svg" alt="" />
+				{{ post()?.comments?.length }}
+			</div>
+		</div>
+
+		<div class="post-comments-wrapper">
+			@for (comment of comments(); track comment.id) {
+			<app-comment [comment]="comment"></app-comment>
+			}
+		</div>
+
+		<app-post-input
+			(created)="onCreated()"
+			[postId]="post()!.id"
+			[isCommentInput]="true"
+		></app-post-input>
+	</div>
+</div>

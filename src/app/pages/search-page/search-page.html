@@ -1,0 +1,9 @@
+<app-profile-filters></app-profile-filters>
+
+<div class="profile-cards__wrapper">
+	<p>Найдено: {{ profiles().length }}</p>
+
+	@for (profile of profiles(); track profile.id) {
+	<app-profile-card [profile]="profile"></app-profile-card>
+	}
+</div>

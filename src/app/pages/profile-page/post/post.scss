@@ -1,0 +1,65 @@
+:host {
+	background: var(--dark-color);
+	border: 1px solid var(--light-color);
+	padding: 12px;
+	display: grid;
+	grid-template-columns: 32px 1fr;
+	grid-gap: 16px;
+}
+
+.post-wrapper {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+.post-body {
+	display: grid;
+	grid-gap: 12px;
+}
+
+.post-header {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	padding: 6px 0;
+}
+
+.post-title {
+	font-size: 18px;
+}
+
+.post-content {
+	font-size: 16px;
+	margin-bottom: 10px;
+}
+
+.post-author {
+	color: var(--light-color);
+	font-size: 16px;
+	font-style: normal;
+	font-weight: 16px;
+	font-weight: 700;
+	margin: 0;
+}
+
+.post-createdat {
+	font-size: 50%;
+	font-size: 14px;
+	margin: 0;
+}
+
+.post-comments-amount {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	color: var(--primary-color);
+	font-size: 14px;
+}
+
+.post-comments-wrapper {
+	max-height: 150px;
+	overflow-y: scroll;
+	display: grid;
+	grid-gap: 8px;
+}

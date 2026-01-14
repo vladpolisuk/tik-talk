@@ -1,0 +1,38 @@
+:host {
+	display: grid;
+	grid-template-columns: 32px 1fr;
+	grid-gap: 16px;
+}
+
+.comment-body {
+	display: grid;
+	grid-gap: 12px;
+}
+
+.comment-header {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	padding: 6px 0;
+}
+
+.comment-text {
+	font-size: 16px;
+	margin-bottom: 10px;
+	margin-top: 0;
+}
+
+.comment-author {
+	color: var(--light-color);
+	font-size: 16px;
+	font-style: normal;
+	font-weight: 16px;
+	font-weight: 700;
+	margin: 0;
+}
+
+.comment-createdat {
+	font-size: 50%;
+	font-size: 14px;
+	margin: 0;
+}

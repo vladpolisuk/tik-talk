@@ -1,0 +1,67 @@
+.profile-card {
+	border: 1px solid var(--light-color);
+	padding: 32px 24px;
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	grid-gap: 32px;
+	background-color: #00000015;
+	backdrop-filter: blur(30px);
+	color: var(--light-color);
+	text-decoration: none;
+}
+
+.avatar-name {
+	display: grid;
+	grid-template-columns: 70px 1fr;
+	grid-gap: 20px;
+	align-items: center;
+}
+
+.profile-card__avatar {
+	width: 70px;
+	height: 70px;
+	border-radius: 50%;
+	overflow: hidden;
+	object-fit: cover;
+}
+
+.profile-content {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+
+.profile-card__username {
+	font-size: 16px;
+	margin: 0;
+	opacity: 0.5;
+}
+
+.profile-card__name {
+	font-size: 18px;
+	margin: 0;
+}
+
+.profile-card__tags {
+	display: flex;
+	flex-direction: row;
+	height: fit-content;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.skill-tag {
+	cursor: pointer;
+	padding: 4px 8px;
+	border-radius: 4px;
+	border: 1px solid var(--light-color);
+	font-size: 12px;
+	font-weight: 700;
+	display: inline;
+	transition: all 0.2s ease;
+
+	&:hover {
+		background-color: var(--light-color);
+		color: var(--dark-color);
+	}
+}

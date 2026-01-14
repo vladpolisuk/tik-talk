@@ -1,0 +1,56 @@
+:host {
+	display: grid;
+	grid-gap: 48px;
+	grid-template-columns: 322px 1fr;
+	padding: 20px;
+}
+
+.profile-form {
+	height: calc(100dvh - 40px);
+	padding: 32px;
+	border: 1px solid var(--light-color);
+	background-color: var(--dark-color);
+	display: flex;
+	gap: 20px;
+	justify-content: space-between;
+	flex-direction: column;
+}
+
+.profile-form__wrapper {
+	display: grid;
+	grid-gap: 20px;
+	height: fit-content;
+}
+
+.two-columns {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	grid-gap: 20px;
+}
+
+.one-column {
+	display: grid;
+	grid-template-columns: 1fr;
+}
+
+.profile-form-message {
+	width: 100%;
+	border-width: 1px;
+	border-style: solid;
+	padding: 14px 20px;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+.profile-form-message-btn {
+	width: fit-content;
+	background-color: green;
+	padding: 6px 20px;
+}
+
+.success-message {
+	color: rgb(73, 184, 73);
+	border-color: green;
+	background-color: rgba(17, 196, 17, 0.119);
+}

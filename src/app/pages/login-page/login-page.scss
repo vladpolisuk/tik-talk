@@ -1,0 +1,63 @@
+:host {
+	display: flex;
+	justify-content: center;
+	height: 100dvh;
+	gap: 40px;
+	align-items: center;
+	margin: 0 160px;
+}
+
+.login-form {
+	width: 100%;
+	max-width: 400px;
+}
+
+.login-form__title {
+	font-size: 48px;
+	font-weight: 700;
+	line-height: 56px;
+	margin: 0;
+	margin-bottom: 60px;
+	color: var(--light-color);
+}
+
+.login-form__fields {
+	display: flex;
+	flex-direction: column;
+	margin-bottom: 20px;
+}
+
+.input-with-icon {
+	display: flex;
+	align-items: center;
+	position: relative;
+}
+
+.input-icon {
+	width: 20px;
+	height: 20px;
+}
+
+.input-right-icon {
+	position: absolute;
+	right: 14px;
+	top: 50%;
+	transform: translateY(-50%);
+	cursor: pointer;
+}
+
+.input-right-button {
+	background: none;
+	border: none;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	position: absolute;
+	padding: 0;
+	height: fit-content;
+	right: 14px;
+	top: 50%;
+	width: fit-content;
+	transform: translateY(-50%);
+	cursor: pointer;
+}

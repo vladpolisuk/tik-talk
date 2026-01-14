@@ -1,0 +1,23 @@
+@if (comment(); as commentData) {
+<app-avatar-circle
+	class="size32"
+	[url]="comment()?.author?.avatarUrl"
+	[alt]="comment()?.author?.username"
+></app-avatar-circle>
+
+<div class="comment-body">
+	<div class="comment-header">
+		<p class="comment-author">
+			{{ comment()?.author?.firstName }} {{ comment()?.author?.lastName }}
+		</p>
+
+		<p class="comment-createdat">
+			{{ comment()?.createdAt | date : "HH:mm, dd MMM y" }}
+		</p>
+	</div>
+
+	<div class="comment-text">
+		{{ comment()?.text }}
+	</div>
+</div>
+}

@@ -1,0 +1,33 @@
+@if (profile) {
+<a [routerLink]="[`/profile/${profile.id}`]" class="profile-card">
+	<div class="avatar-name">
+		<app-avatar-circle
+			[url]="profile.avatarUrl"
+			[alt]="profile.username"
+			class="size70"
+		></app-avatar-circle>
+
+		<div class="profile-content">
+			<p class="profile-card__name">
+				{{ profile.firstName }} {{ profile.lastName }}
+			</p>
+
+			<p class="profile-card__username">{{ profile.username }}</p>
+		</div>
+	</div>
+
+	<div class="profile-card__description">
+		{{ profile.description || "No description available." }}
+	</div>
+
+	<div class="profile-card__tags">
+		@for (skill of profile.stack; track skill) {
+		<span class="skill-tag">{{ skill }}</span>
+		}
+	</div>
+
+	<div class="profile-card__btns">
+		<button class="btn">Follow</button>
+	</div>
+</a>
+}

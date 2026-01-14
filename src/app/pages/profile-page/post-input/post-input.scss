@@ -1,0 +1,57 @@
+:host {
+	display: grid;
+	padding: 16px;
+	background-color: var(--dark-color);
+	border: 1px solid var(--light-color);
+	grid-template-columns: 32px 1fr 44px;
+	grid-gap: 12px;
+}
+
+:host.comment {
+	border: 1px dashed var(--light-color);
+}
+
+.post-form {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+
+	& > .form-input {
+		border: none;
+		padding-left: 10px;
+		font-size: 18px;
+		padding-top: 6px;
+
+		&:hover,
+		&:focus-visible {
+			border: none;
+			outline: none;
+		}
+	}
+}
+
+.hidden-textarea {
+	resize: none;
+	background: var(--dark-color);
+	border: none;
+	color: var(--light-color);
+	font-family: sans-serif;
+	padding: 10px;
+	padding-top: 6px;
+	font-size: 16px;
+	line-height: 18px;
+
+	&:hover,
+	&:focus-visible {
+		outline: none;
+	}
+}
+
+.btn-icon {
+	padding: 12px;
+}
+
+.send-btn-icon {
+	width: 20px;
+	height: 20px;
+}

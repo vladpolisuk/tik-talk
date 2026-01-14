@@ -1,0 +1,41 @@
+:host {
+	display: grid;
+	grid-gap: 32px;
+	grid-template-columns: 123px 1fr;
+	padding-bottom: 16px;
+	border-bottom: 1px solid var(--light-color);
+}
+
+.avatar-upload-image {
+	height: 123px;
+	width: 123px;
+	border-radius: 50%;
+	object-fit: cover;
+}
+
+.dropzone {
+	border: 1px solid var(--light-color);
+	padding: 16px;
+	border-style: dashed;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-direction: column;
+
+	img {
+		width: 20px;
+		height: 20px;
+	}
+
+	p {
+		font-size: 18px;
+	}
+
+	&.fileover {
+		border-color: var(--primary-color);
+	}
+}
+
+.avatar-input {
+	display: none;
+}

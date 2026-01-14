@@ -1,0 +1,96 @@
+<div></div>
+
+<form class="profile-form" [formGroup]="form">
+	<div class="profile-form__wrapper">
+		@if (successMessage()) {
+		<div class="profile-form-message success-message">
+			{{ successMessage() }}
+			<button
+				(click)="clearMessage()"
+				class="btn profile-form-message-btn"
+			>
+				Хорошо
+			</button>
+		</div>
+		}
+
+		<div class="two-columns">
+			<label class="form-label">
+				Имя
+
+				<input
+					formControlName="firstName"
+					type="text"
+					class="form-input"
+					placeholder="Иван"
+				/>
+			</label>
+
+			<label class="form-label">
+				Фамилия
+
+				<input
+					formControlName="lastName"
+					type="text"
+					class="form-input"
+					placeholder="Иванов"
+				/>
+			</label>
+		</div>
+
+		<div class="one-column">
+			<label class="form-label">
+				Никнейм
+
+				<input
+					formControlName="username"
+					type="text"
+					class="form-input"
+					placeholder="@username"
+				/>
+			</label>
+		</div>
+
+		<div class="one-column">
+			<label class="form-label">
+				О себе
+
+				<textarea
+					formControlName="description"
+					class="form-textarea"
+					rows="4"
+					placeholder="Расскажите о себе"
+				></textarea>
+			</label>
+		</div>
+
+		<div class="one-column">
+			<label class="form-label">
+				Аватар
+
+				<app-avatar-upload></app-avatar-upload>
+			</label>
+		</div>
+
+		<div class="one-column">
+			<label class="form-label">
+				Стэк
+
+				<input
+					formControlName="stack"
+					type="text"
+					class="form-input"
+					placeholder="Навыки, технологии"
+				/>
+			</label>
+		</div>
+	</div>
+
+	<div>
+		<div>
+			<button type="submit" class="btn" (click)="onSave()">
+				Сохранить
+			</button>
+		</div>
+	</div>
+</form>

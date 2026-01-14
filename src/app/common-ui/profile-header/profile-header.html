@@ -1,0 +1,25 @@
+<header class="profile-header">
+	@if (profile(); as profile) {
+	<app-avatar-circle
+		[alt]="profile.username"
+		[url]="profile.avatarUrl"
+		class="size112"
+	></app-avatar-circle>
+
+	<div class="profile-header-content">
+		<h4 class="profile-header-fullname">
+			{{ profile.firstName }} {{ profile.lastName }}
+		</h4>
+
+		<p class="profile-header-username">
+			{{ profile.username }}
+		</p>
+	</div>
+
+	@if (me && me.id === profile.id) {
+	<a [routerLink]="['/settings']" class="btn profile-header-btn">
+		Редактировать
+		<img src="/assets/settings-black.svg" alt="setting" />
+	</a>
+	} }
+</header>
